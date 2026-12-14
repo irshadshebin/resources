@@ -16,6 +16,27 @@
           "file": "uploads/Master_Excel_Dashboard_Practice.xlsx"
         }
       ]
+    },
+    {
+      "id": "gstr2b",
+      "category": "Gst",
+      "badge": "FREE RESOURCE",
+      "title": "GSTR 2B Reconciliation",
+      "description": "  ",
+      "buttons": [
+        {
+          "label": "Download Tutorial PDF Guide",
+          "file": "uploads/gstr2b_tutorial_guide.pdf"
+        },
+        {
+          "label": "Download Month End Checklist PDF",
+          "file": "uploads/gstr2b_month_end_checklist.pdf"
+        },
+        {
+          "label": "Download Excel Reconciliation File (.xlsx)",
+          "file": "uploads/gstr2b_reconciliation_workbook.xlsx"
+        }
+      ]
     }
   ]
 }
