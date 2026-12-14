@@ -18,22 +18,22 @@
       ]
     },
     {
-      "id": "gstr2b",
+      "id": "gstr-2b reconciliation",
       "category": "Gst",
       "badge": "FREE RESOURCE",
-      "title": "GSTR 2B Reconciliation",
-      "description": "  ",
+      "title": "GSTR-2B Reconciliation in TallyPrime",
+      "description": "Learn how to reconcile your Purchase Register with GSTR-2B in TallyPrime. Follow a practical, step-by-step workflow covering invoice matching, mismatch resolution, ITC verification, and GSTR-3B Table 4(A) preparation.",
       "buttons": [
         {
-          "label": "Download Tutorial PDF Guide",
+          "label": "Download Full Tutorial PDF Guide",
           "file": "uploads/gstr2b_tutorial_guide.pdf"
         },
         {
-          "label": "Download Month End Checklist PDF",
+          "label": "Download Month-End Checklist PDF",
           "file": "uploads/gstr2b_month_end_checklist.pdf"
         },
         {
-          "label": "Download Excel Reconciliation File (.xlsx)",
+          "label": "Download Excel Reconciliation Workbook (.xlsx)",
           "file": "uploads/gstr2b_reconciliation_workbook.xlsx"
         }
       ]
