@@ -1,6 +1,6 @@
 {
-  "showSearchFilter": false,
-  "showViewAllBtn": false,
+  "showSearchFilter": true,
+  "showViewAllBtn": true,
   "viewAllBtnText": "View All Free Resources",
   "showPortfolioLink": false,
   "portfolioBtnText": "View My Portfolio & CV",
